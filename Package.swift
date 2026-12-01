@@ -32,108 +32,108 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AgoraRtcKit",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraRtcKit.xcframework.zip",
-            checksum: "055a0bb7b8e4357c9f28d6863dafbb5e9f95a0d9c65dad5fd64e6f6230f075c2"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraRtcKit.xcframework.zip",
+            checksum: "7288d36984a9f64c59c83df01267eb7b65dad958b7b1325418847a4b90aea405"
         ),
         .binaryTarget(
             name: "Agorafdkaac",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/Agorafdkaac.xcframework.zip",
-            checksum: "8d24037b08a2aefabc8827d74358ca9cc00aad04628cef775d6586e19b4f6995"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/Agorafdkaac.xcframework.zip",
+            checksum: "06352e5abecb616dd3160dbda42c1a28a72ba7646560ac55f8f8d87be6563f16"
         ),
         .binaryTarget(
             name: "Agoraffmpeg",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/Agoraffmpeg.xcframework.zip",
-            checksum: "789c055e737f18be5fc2fafeff76a75cbbda94e8daf43f349d9c067e1fb6285f"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/Agoraffmpeg.xcframework.zip",
+            checksum: "528a40a246acad1d29b201b73dd0250240537e587605e0d5dfa152c8d6eb53cc"
         ),
         .binaryTarget(
             name: "AgoraSoundTouch",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraSoundTouch.xcframework.zip",
-            checksum: "624879b6a82fde046862c54b5619171c4ea64e691bd98282b0bce7c2b5488357"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraSoundTouch.xcframework.zip",
+            checksum: "1594f5a264c5ffcd8598b4dd47d10fc8d51a42b1444f5a55b9e56e0416186ebc"
         ),
         .binaryTarget(
             name: "video_dec",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/video_dec.xcframework.zip",
-            checksum: "aed2686a7a7d2b00ae2206b4899b3e1943abffd68fa67f65e8f6e9e13cb999ca"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/video_dec.xcframework.zip",
+            checksum: "7b248d1a59a1f46e94366b865f016e87e2b55c4b30bca4a7d96cc7e728e2cbec"
         ),
         .binaryTarget(
             name: "AgoraAiNoiseSuppressionExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraAiNoiseSuppressionExtension.xcframework.zip",
-            checksum: "894e8d3d3fdee4220e6da29598eea3f9fad1e5d4e0781df5ba756e85bead34e8"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraAiNoiseSuppressionExtension.xcframework.zip",
+            checksum: "4b06a340a2db9b7e3d092563e6938202a20a391f6e3f3dbc0aa47050ad9e86e4"
         ),
         .binaryTarget(
             name: "AgoraAiNoiseSuppressionLLExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraAiNoiseSuppressionLLExtension.xcframework.zip",
-            checksum: "2c72db1b75513d7defe62defff96ec374bc28cd2dce793e21d6f9b45ce10f430"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraAiNoiseSuppressionLLExtension.xcframework.zip",
+            checksum: "cf864e5356115894da0903b06de937d1232b3573fc82c57187a49bdd1221cccb"
         ),
         .binaryTarget(
             name: "AgoraAudioBeautyExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraAudioBeautyExtension.xcframework.zip",
-            checksum: "58076225b8d584f0ed3586c6213c132a1e4e078150016ed2c44ea0480681bea0"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraAudioBeautyExtension.xcframework.zip",
+            checksum: "d8e30a1a81c879d848a030b7d23d72372e752f3462c32b5ee7dd130854e66168"
         ),
         .binaryTarget(
             name: "AgoraClearVisionExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraClearVisionExtension.xcframework.zip",
-            checksum: "036dc8e8a35623b9cf32ac376114e947ac036dc6135d9d03845cbfd2fe774c83"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraClearVisionExtension.xcframework.zip",
+            checksum: "6fee7201d9339d8a1d93a4be1e4fe89ba1b94780157a2da71c582c83c1da7518"
         ),
         .binaryTarget(
             name: "AgoraContentInspectExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraContentInspectExtension.xcframework.zip",
-            checksum: "c99d88a68edb13f79a6344f2fbd79d1658b943ce9eca08f3cc072b2939ee7ffd"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraContentInspectExtension.xcframework.zip",
+            checksum: "2bbc5034a9957ef778da751cfa1f060f3acd9809d9b5a2cffea2480590b61a04"
         ),
         .binaryTarget(
             name: "AgoraSpatialAudioExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraSpatialAudioExtension.xcframework.zip",
-            checksum: "152c78cbd72286d904328ada92aeeb8411bb46b68b26d01a63c7bf798083df16"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraSpatialAudioExtension.xcframework.zip",
+            checksum: "2d262d0f6c114b930513ee70d873e0b470be978c10144890af398e0c622bf40d"
         ),
         .binaryTarget(
             name: "AgoraVideoSegmentationExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraVideoSegmentationExtension.xcframework.zip",
-            checksum: "106e51178774709eb5bfd1cea2b74e4c94ff12d90149b50d385c254d30369931"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraVideoSegmentationExtension.xcframework.zip",
+            checksum: "f90354f1351dfb8c954b5aa2323807dcac2aa643ec3249eceb613bdb3738aa5f"
         ),
         .binaryTarget(
             name: "AgoraAiEchoCancellationExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraAiEchoCancellationExtension.xcframework.zip",
-            checksum: "63796c1f5f8d6e66107104fbf87888e53d993a86f2a374121aa2256b4f73712b"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraAiEchoCancellationExtension.xcframework.zip",
+            checksum: "0b9c86bfd646af29d0f9900fcd6fae699b3f863335720c067f9dc9873b79e875"
         ),
         .binaryTarget(
             name: "AgoraAiEchoCancellationLLExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraAiEchoCancellationLLExtension.xcframework.zip",
-            checksum: "3ec9880371fe990e37774729a39c676827969f25b258cb3af5564a3680d5d599"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraAiEchoCancellationLLExtension.xcframework.zip",
+            checksum: "61131ba964b1f5aab5e107f073ad67b732b1618fd8f091ee68133a6f9215e6ab"
         ),
         .binaryTarget(
             name: "AgoraVideoQualityAnalyzerExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraVideoQualityAnalyzerExtension.xcframework.zip",
-            checksum: "fd82b0fd604be9a7038e42f27d54a1589646e4c39074d075979d734c69f5baa3"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraVideoQualityAnalyzerExtension.xcframework.zip",
+            checksum: "5ee9baf14b0f7d03e205bbdb99f6c026f8edb3f14097344bc6fbe6112bd12ccb"
         ),
         .binaryTarget(
             name: "AgoraFaceDetectionExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraFaceDetectionExtension.xcframework.zip",
-            checksum: "83504235a25a33b356293939cdb9e5f0febecad4d9e923e8582fff3ab9f347d5"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraFaceDetectionExtension.xcframework.zip",
+            checksum: "a2ded182f103cebee69e786eea1a9e14e2b45d0af2098eb3505e1218ad3f8846"
         ),
         .binaryTarget(
             name: "AgoraFaceCaptureExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraFaceCaptureExtension.xcframework.zip",
-            checksum: "e09d7ed4dffbbbf3afaa5fb6ca43271b02edef3ca773efe935ca1f5963053887"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraFaceCaptureExtension.xcframework.zip",
+            checksum: "10f14b6bf5e0d2c5d8fc960d6f467952d68448a0f2a581988fba5e3eceb7c24a"
         ),
         .binaryTarget(
             name: "AgoraLipSyncExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraLipSyncExtension.xcframework.zip",
-            checksum: "15076ea17f1b1a663b72ad15affd320ba9029b94caf325142470fbd10b6e2c9e"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraLipSyncExtension.xcframework.zip",
+            checksum: "b6cd03c7cf59ae056b7bf9e1dbd91c1352b76d6117c9809df9b02cea25167489"
         ),
         .binaryTarget(
             name: "AgoraVideoEncoderExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraVideoEncoderExtension.xcframework.zip",
-            checksum: "b0c7c6c4447c9770b74274e3d19196f3fe2c0a77d8c33bb7f2e770bb88df8bb0"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraVideoEncoderExtension.xcframework.zip",
+            checksum: "de8139017bf974ecf75e99ff5f14ff697850474b06bcc4f91997c6947442860d"
         ),
         .binaryTarget(
             name: "AgoraVideoAv1EncoderExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraVideoAv1EncoderExtension.xcframework.zip",
-            checksum: "820c524c65fecea1e71dd1245e88f52ab28f09d624a010ed72bf5fbcdcb11722"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraVideoAv1EncoderExtension.xcframework.zip",
+            checksum: "6dd8d1b2b1ca37956d3e652c4495cd1711c172db22dd144c2202d53f4c1c1a54"
         ),
         .binaryTarget(
             name: "AgoraReplayKitExtension",
-            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.5.3-rc.10/AgoraReplayKitExtension.xcframework.zip",
-            checksum: "bd451fbbf35360e958e0c7e8136ba93ad21139fe0f12a8e2acd52b817101d422"
+            url: "https://download.agora.io/swiftpm/AgoraRtcEngine_iOS/4.7.1/AgoraReplayKitExtension.xcframework.zip",
+            checksum: "a5d06875b592e6bf16f096fe62347e563648f7f47e0ef60e79ddc89c0438ff85"
         ),
         .target(
             name: "AgoraInfra_iOS",
